@@ -1,5 +1,5 @@
-name: flutter_application_1
-description: "A new Flutter project."
+name: speedzone
+description: "SpeedZone: app de gestão interna de oficina mecânica (TCC)."
 publish_to: 'none'
 version: 0.2.0  
 
